@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Free AI Logo Generator. Create professional, unique logos in seconds using artificial intelligence. No signup, no watermarks, instant download." name="description"/>
+<meta content="ai генератор логотипов --skip-publish, ai генератор логотипов --skip-publish онлайн, ai генератор логотипов --skip-publish бесплатно, ai генератор логотипов --skip-publish для бизнеса, ai генератор логотипов --skip-publish генератор, лучший ai генератор логотипов --skip-publish, ai генератор логотипов --skip-publish 2024, ai генератор логотипов --skip-publish отзывы, как сделать ai генератор логотипов --skip-publish, ai генератор логотипов --skip-publish сервис" name="keywords"/>
+<meta content="index, follow" name="robots"/>
+<meta content="AI Logo Generator - Create Professional Logos Free" property="og:title"/>
+<meta content="Generate stunning logos with AI in seconds. 100% free, no signup required." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://yuirew31-dot.github.io/ai-генератор-логотипов---skip-publish/" property="og:url"/>
+<title>AI Logo Generator - Create Professional Logos Free | Instant AI Design</title>
+<link href="https://yuirew31-dot.github.io/ai-генератор-логотипов---skip-publish/" rel="canonical"/>
+<link href="style.css" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI Logo Generator - AI генератор логотипов --skip-publish", "description": "Free AI-powered logo generator. Create professional logos in seconds.", "url": "https://yuirew31-dot.github.io/ai-генератор-логотипов---skip-publish/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is this?", "acceptedAnswer": {"@type": "Answer", "text": "An AI-powered logo generator that creates professional, unique logos in seconds using advanced machine learning algorithms. No design skills needed."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! Generate unlimited logos completely free. Premium options available for advanced features like vector exports and brand kits."}}, {"@type": "Question", "name": "Do I need design skills?", "acceptedAnswer": {"@type": "Answer", "text": "Not at all. The AI does all the work. Simply describe your brand and get dozens of professional logo options instantly."}}, {"@type": "Question", "name": "Can I use logos commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, all generated logos come with a commercial license. Use them for your business, website, social media, or any commercial project."}}, {"@type": "Question", "name": "How do I download my logo?", "acceptedAnswer": {"@type": "Answer", "text": "Click the download button and choose your format: PNG (with transparent background), SVG (vector), or PDF (print-ready)."}}, {"@type": "Question", "name": "How fast is generation?", "acceptedAnswer": {"@type": "Answer", "text": "Most logos are generated in 3-5 seconds. You can regenerate with different styles as many times as you want."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "AI Logo Generator - Create Professional Logos Free | Instant AI Design", "url": "https://yuirew31-dot.github.io/"}</script></head>
+<body>
+<nav class="navbar">
+<div class="container">
+<a class="logo" href="/">LogoAI</a>
+<ul class="nav-links">
+<li><a href="#generator">Generator</a></li>
+<li><a href="#styles">Styles</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a class="btn-nav" href="#generator">Try Free</a></li>
+</ul>
+<button class="mobile-menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
+</div>
+</nav>
+<main>
+<section class="hero" id="hero">
+<div class="container">
+<h1>AI Logo Generator</h1>
+<p class="hero-subtitle">Create stunning professional logos in seconds with artificial intelligence. Free, no signup, instant download.</p>
+<a class="btn btn-primary btn-large" href="#generator">Try Free</a>
+</div>
+</section>
+<section class="section generator-section" id="generator">
+<div class="container">
+<h2>Generate Your Logo</h2>
+<p>Enter your brand name and select a style. AI will create a unique logo for you.</p>
+<div class="generator-form">
+<input class="input-field" id="company-name" placeholder="Brand or company name" type="text"/>
+<select class="input-field select-field" id="logo-style">
+<option value="modern minimalist">Modern Minimalist</option>
+<option value="bold gradient">Gradient Bold</option>
+<option value="vintage badge">Vintage Badge</option>
+<option value="neon glow">Neon Glow</option>
+<option value="nature organic">Nature Organic</option>
+<option value="geometric abstract">Geometric Abstract</option>
+</select>
+<button class="btn btn-primary" id="generate-btn" onclick="generateLogo()">Generate Logo</button>
+</div>
+<div class="logo-result" id="logo-result" style="display:none;">
+<div class="loading" id="loading" style="display:none;">
+<div class="spinner"></div>
+<p>AI is generating your logo...</p>
+</div>
+<img alt="Generated logo" id="logo-image" src="" style="display:none; max-width:512px; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.12);"/>
+<div class="download-buttons" id="download-buttons" style="display:none;">
+<button class="btn btn-primary" onclick="downloadLogo()">Download PNG</button>
+<button class="btn btn-secondary" onclick="generateLogo()">Regenerate</button>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="styles">
+<div class="container">
+<h2>Logo Styles</h2>
+<p>Choose from six professional styles to match your brand personality</p>
+<div class="styles-grid">
+<div class="style-card" onclick="selectStyle('modern minimalist')">
+<div class="style-preview" style="background:linear-gradient(135deg,#667eea,#764ba2)"></div>
+<h3>Modern Minimalist</h3>
+<p>Clean, simple, elegant</p>
+</div>
+<div class="style-card" onclick="selectStyle('bold gradient')">
+<div class="style-preview" style="background:linear-gradient(135deg,#f093fb,#f5576c)"></div>
+<h3>Gradient Bold</h3>
+<p>Vibrant, energetic, modern</p>
+</div>
+<div class="style-card" onclick="selectStyle('vintage badge')">
+<div class="style-preview" style="background:linear-gradient(135deg,#c9a96e,#8b6914)"></div>
+<h3>Vintage Badge</h3>
+<p>Classic, trustworthy, timeless</p>
+</div>
+<div class="style-card" onclick="selectStyle('neon glow')">
+<div class="style-preview" style="background:linear-gradient(135deg,#0f0c29,#302b63)"></div>
+<h3>Neon Glow</h3>
+<p>Futuristic, tech, cyberpunk</p>
+</div>
+<div class="style-card" onclick="selectStyle('nature organic')">
+<div class="style-preview" style="background:linear-gradient(135deg,#11998e,#38ef7d)"></div>
+<h3>Nature Organic</h3>
+<p>Eco, natural, fresh</p>
+</div>
+<div class="style-card" onclick="selectStyle('geometric abstract')">
+<div class="style-preview" style="background:linear-gradient(135deg,#4facfe,#00f2fe)"></div>
+<h3>Geometric Abstract</h3>
+<p>Mathematical, modern, creative</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="features">
+<div class="container">
+<h2>Why Choose LogoAI</h2>
+<div class="features-grid">
+<div class="feature-card">
+<div class="feature-icon">⚡</div>
+<h3>100% Free</h3>
+<p>Generate unlimited logos with no hidden fees, watermarks, or signup required</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">🔧</div>
+<h3>AI-Powered</h3>
+<p>Advanced neural networks create unique, professional designs tailored to your brand</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">⏱</div>
+<h3>Instant Results</h3>
+<p>Get your logo in seconds, not days. Download immediately in multiple formats</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">⭐</div>
+<h3>High Quality</h3>
+<p>Vector-ready output suitable for print, web, and social media at any resolution</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">📝</div>
+<h3>Unlimited Variations</h3>
+<p>Try different styles, colors, and layouts until you find the perfect match</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon">🚀</div>
+<h3>Easy to Use</h3>
+<p>Intuitive interface designed for everyone — no tutorials or design experience needed</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="container">
+<h2>How It Works</h2>
+<div class="steps-grid">
+<div class="step">
+<div class="step-number">1</div>
+<h3>Enter Your Brand Name</h3>
+<p>Type the name of your company, project, or brand into the generator.</p>
+</div>
+<div class="step">
+<div class="step-number">2</div>
+<h3>Choose a Style</h3>
+<p>Select from modern, vintage, neon, or other styles that match your vision.</p>
+</div>
+<div class="step">
+<div class="step-number">3</div>
+<h3>AI Creates Your Logo</h3>
+<p>Our AI analyzes your input and generates unique, professional logo options.</p>
+</div>
+<div class="step">
+<div class="step-number">4</div>
+<h3>Download &amp; Use</h3>
+<p>Download your logo in high quality PNG format, ready for any use.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="faq">
+<div class="container">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-list">
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    What is this?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>An AI-powered logo generator that creates professional, unique logos in seconds using advanced machine learning algorithms. No design skills needed.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    Is it really free?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>Yes! Generate unlimited logos completely free. Premium options available for advanced features like vector exports and brand kits.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    Do I need design skills?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>Not at all. The AI does all the work. Simply describe your brand and get dozens of professional logo options instantly.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    Can I use logos commercially?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>Yes, all generated logos come with a commercial license. Use them for your business, website, social media, or any commercial project.</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    How do I download my logo?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>Click the download button and choose your format: PNG (with transparent background), SVG (vector), or PDF (print-ready).</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                    How fast is generation?
+                    <span class="faq-icon">+</span>
+</button>
+<div class="faq-answer"><p>Most logos are generated in 3-5 seconds. You can regenerate with different styles as many times as you want.</p></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section cta-section" id="cta">
+<div class="container">
+<h2>Create Your Logo Now</h2>
+<p>Join thousands of users who have already created their perfect logo with AI.</p>
+<a class="btn btn-primary btn-large" href="#generator">Start Free</a>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">
+<p>© 2024 LogoAI. Free AI Logo Generator. All rights reserved.</p>
+</div>
+</footer>
+<script>
+    var LOGO_STYLES = [{"name": "Modern Minimalist", "prompt": "modern minimalist flat logo design, clean lines, simple geometric shapes, professional, white background"}, {"name": "Gradient Bold", "prompt": "bold gradient logo design, vibrant colors, modern tech style, professional, white background"}, {"name": "Vintage Badge", "prompt": "vintage badge logo design, retro style, emblem, classic typography, professional, white background"}, {"name": "Neon Glow", "prompt": "neon glow logo design, dark background, glowing effects, futuristic, cyberpunk style, professional"}, {"name": "Nature Organic", "prompt": "organic nature logo design, earthy tones, leaf elements, eco-friendly style, professional, white background"}, {"name": "Geometric Abstract", "prompt": "geometric abstract logo design, mathematical shapes, modern art style, professional, white background"}];
+    </script>
+<script src="script.js"></script>
+</body>
+</html>
